@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Memorial — Ağustos–Eylül 2026 Çalışma Programı</title>
+  <meta name="description" content="Özbekistan programı: hekim ziyaret takvimi ve Transplantasyon, Onkoloji, Ortopedi gelişim planı. Memorial Sağlık Grubu." />
+  <meta property="og:title" content="Memorial — Ağustos–Eylül 2026 Çalışma Programı" />
+  <meta property="og:description" content="Taşkent & Buhara · Transplantasyon · Onkoloji · Ortopedi" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>M</text></svg>" />
+  <style>
+    :root {
+      --red: #c11e43;
+      --red-dark: #780a22;
+      --red-soft: #fdf0f3;
+      --navy: #151b26;
+      --muted: #606587;
+      --line: #d4d7dd;
+      --gray: #f5f6f8;
+      --body: #3a3f4b;
+      --white: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      height: 100%;
+      font-family: Arial, Helvetica, "Segoe UI", sans-serif;
+      background: #0d1117;
+      color: var(--navy);
+      overflow: hidden;
+    }
+
+    /* Top bar */
+    .chrome {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 50;
+      height: 52px;
+      background: var(--white);
+      border-bottom: 1px solid var(--line);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 16px 0 20px;
+      box-shadow: 0 1px 4px rgba(21,27,38,.06);
+    }
+    .chrome-brand { display: flex; align-items: center; gap: 14px; min-width: 0; }
+    .chrome-brand img { height: 22px; width: auto; display: block; }
+    .chrome-brand .sep { width: 1px; height: 18px; background: var(--line); }
+    .chrome-brand span {
+      font-size: 12px; color: var(--muted); white-space: nowrap;
+      overflow: hidden; text-overflow: ellipsis;
+    }
+    .chrome-actions { display: flex; align-items: center; gap: 8px; }
+    .btn {
+      border: 1px solid var(--line);
+      background: var(--white);
+      color: var(--navy);
+      font-size: 12px; font-weight: 600;
+      padding: 8px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex; align-items: center; gap: 6px;
+      transition: .15s ease;
+    }
+    .btn:hover { border-color: var(--red); color: var(--red); }
+    .btn-primary {
+      background: var(--red); border-color: var(--red); color: #fff;
+    }
+    .btn-primary:hover { background: var(--red-dark); border-color: var(--red-dark); color: #fff; }
+
+    /* Stage */
+    .stage {
+      position: fixed; top: 52px; bottom: 56px; left: 0; right: 0;
+      display: flex; align-items: center; justify-content: center;
+      padding: 16px;
+      background: linear-gradient(180deg, #e8eaed 0%, #d5d8de 100%);
+    }
+    .slide-frame {
+      width: min(1120px, 100%);
+      aspect-ratio: 16 / 9;
+      background: var(--white);
+      border-radius: 10px;
+      box-shadow: 0 18px 50px rgba(21,27,38,.18);
+      overflow: hidden;
+      position: relative;
+    }
+    .slides { position: absolute; inset: 0; }
+    .slide {
+      position: absolute; inset: 0;
+      padding: 0;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .28s ease;
+      display: flex; flex-direction: column;
+      background: var(--white);
+    }
+    .slide.active { opacity: 1; pointer-events: auto; z-index: 2; }
+
+    /* Letterhead */
+    .lh-top { height: 4px; background: var(--red); flex-shrink: 0; }
+    .lh-head {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 36px 10px;
+      border-bottom: 1px solid var(--line);
+      flex-shrink: 0;
+    }
+    .lh-head img { height: 20px; }
+    .lh-meta { text-align: right; font-size: 10px; color: var(--muted); line-height: 1.4; }
+    .lh-title {
+      padding: 16px 36px 6px;
+      font-size: clamp(18px, 2.2vw, 26px);
+      font-weight: 700; color: var(--navy);
+    }
+    .lh-sub {
+      padding: 0 36px 14px;
+      font-size: clamp(12px, 1.2vw, 14px);
+      color: var(--red); font-weight: 500;
+    }
+    .lh-body {
+      flex: 1; padding: 0 36px 12px;
+      overflow: hidden;
+    }
+    .lh-foot {
+      margin-top: auto;
+      padding: 10px 36px 12px;
+      border-top: 1px solid var(--line);
+      display: flex; justify-content: space-between;
+      font-size: 10px; color: var(--muted);
+      flex-shrink: 0;
+    }
+    .lh-foot .pg { color: var(--red); font-weight: 700; }
+
+    /* Cover */
+    .cover {
+      background: var(--white);
+      border-left: 8px solid var(--red);
+      padding: 0;
+    }
+    .cover .inner { padding: 48px 56px 0; flex: 1; display: flex; flex-direction: column; }
+    .cover .eyebrow { font-size: 12px; color: var(--muted); letter-spacing: 3px; margin: 12px 0 20px; }
+    .cover h1 {
+      font-size: clamp(28px, 4vw, 42px);
+      line-height: 1.15; color: var(--navy); margin: 8px 0 18px;
+    }
+    .cover .bar { width: 56px; height: 4px; background: var(--red); margin-bottom: 18px; }
+    .cover .lead { font-size: clamp(13px, 1.4vw, 16px); color: var(--body); max-width: 720px; line-height: 1.5; }
+    .cover .strip {
+      margin-top: 28px; background: var(--gray); padding: 16px 20px;
+      font-size: clamp(12px, 1.3vw, 15px); color: var(--navy);
+    }
+    .cover .strip strong { color: var(--red); }
+    .cover .bottom {
+      margin-top: auto; background: var(--navy); color: #fff;
+      padding: 14px 56px; font-size: 12px;
+    }
+
+    /* Content helpers */
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; height: 100%; }
+    .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; height: 100%; }
+    .card {
+      border: 1px solid var(--line);
+      background: var(--white);
+      padding: 14px 16px;
+      position: relative;
+      min-height: 0;
+    }
+    .card.top-red::before {
+      content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: var(--red);
+    }
+    .card.left-red { border-left: 4px solid var(--red); }
+    .card h3 { font-size: clamp(13px, 1.3vw, 15px); color: var(--navy); margin-bottom: 8px; }
+    .card p, .card li { font-size: clamp(11px, 1.15vw, 13px); color: var(--body); line-height: 1.45; }
+    .card ul { padding-left: 16px; }
+    .card li { margin-bottom: 4px; }
+    .toc-item {
+      background: var(--gray); border-left: 4px solid var(--red);
+      padding: 12px 14px; display: flex; gap: 12px; align-items: center;
+    }
+    .toc-item .n { color: var(--red); font-weight: 700; font-size: 16px; width: 28px; }
+    .toc-item .t { font-weight: 700; font-size: 13px; color: var(--navy); }
+    .toc-item .d { font-size: 11px; color: var(--muted); margin-top: 2px; }
+
+    table.m {
+      width: 100%; border-collapse: collapse; font-size: clamp(10px, 1.05vw, 12px);
+    }
+    table.m th {
+      background: var(--red); color: #fff; text-align: left;
+      padding: 9px 10px; font-weight: 700;
+    }
+    table.m td {
+      padding: 8px 10px; border-bottom: 1px solid var(--line); color: var(--navy);
+      vertical-align: middle;
+    }
+    table.m tr:nth-child(even) td { background: var(--gray); }
+    .note {
+      margin-top: 10px; background: var(--red-soft); color: var(--red-dark);
+      padding: 8px 12px; font-size: 11px; font-style: italic;
+    }
+    .metric-bar {
+      background: var(--navy); color: #fff; padding: 16px 20px; margin-top: 12px;
+    }
+    .metric-bar .lab { color: var(--red); font-size: 11px; font-weight: 700; letter-spacing: 1px; margin-bottom: 6px; }
+    .metric-bar .vals { font-size: clamp(13px, 1.4vw, 16px); }
+    .metric-bar strong { color: #fff; }
+    .metric-bar span { color: #a0a5b0; }
+    .phase {
+      border: 1px solid var(--line); border-left: 5px solid var(--red);
+      padding: 12px 16px; margin-bottom: 10px; background: var(--gray);
+    }
+    .phase .ph { color: var(--red); font-weight: 700; font-size: 13px; }
+    .phase .tm { float: right; color: var(--muted); font-size: 12px; }
+    .phase .tx { clear: both; margin-top: 6px; font-size: 12px; color: var(--body); line-height: 1.45; }
+    .head-card {
+      background: var(--red); color: #fff; padding: 12px 14px; margin: -14px -16px 12px;
+    }
+    .head-card .d { font-weight: 700; font-size: 14px; }
+    .head-card .f { font-size: 11px; opacity: .92; margin-top: 2px; }
+    .navy-panel {
+      background: var(--navy); color: #fff; padding: 16px 18px; height: 100%;
+    }
+    .navy-panel h3 { color: var(--red); font-size: 13px; letter-spacing: 1px; margin-bottom: 12px; }
+    .kpi { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 10px; }
+    .kpi .dot {
+      width: 22px; height: 22px; border-radius: 50%; background: var(--red);
+      color: #fff; font-size: 11px; font-weight: 700;
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .kpi span { font-size: 12px; line-height: 1.35; padding-top: 2px; }
+    .timeline {
+      position: relative; margin: 28px 8px 16px; height: 8px;
+      background: var(--red); border-radius: 4px;
+    }
+    .tl-points {
+      display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin-top: -28px;
+    }
+    .tl-points .pt { text-align: center; position: relative; padding-top: 18px; }
+    .tl-points .dot {
+      width: 14px; height: 14px; background: var(--red); border: 2px solid #fff;
+      border-radius: 50%; margin: 0 auto 10px; box-shadow: 0 0 0 2px var(--red);
+    }
+    .tl-points .lb { font-size: 11px; font-weight: 700; color: var(--navy); }
+    .tl-points .sb { font-size: 11px; color: var(--body); margin-top: 4px; white-space: pre-line; }
+    .soft { background: var(--gray); border-left: 4px solid var(--red); padding: 12px 14px; }
+    .soft h4 { font-size: 12px; color: var(--navy); margin-bottom: 4px; }
+    .soft p { font-size: 11px; color: var(--body); }
+
+    /* Bottom nav */
+    .dock {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      height: 56px; background: var(--white);
+      border-top: 1px solid var(--line);
+      display: flex; align-items: center; justify-content: center; gap: 16px;
+      padding: 0 16px;
+    }
+    .dock button {
+      width: 40px; height: 40px; border-radius: 50%;
+      border: 1px solid var(--line); background: var(--white);
+      color: var(--navy); font-size: 18px; cursor: pointer;
+    }
+    .dock button:hover { border-color: var(--red); color: var(--red); }
+    .dock button:disabled { opacity: .35; cursor: default; }
+    .progress {
+      width: min(360px, 40vw); height: 4px; background: var(--line); border-radius: 2px; overflow: hidden;
+    }
+    .progress > i {
+      display: block; height: 100%; background: var(--red); width: 0%;
+      transition: width .25s ease;
+    }
+    .counter { font-size: 12px; color: var(--muted); min-width: 64px; text-align: center; font-weight: 600; }
+    .hint { position: fixed; bottom: 64px; right: 16px; font-size: 11px; color: #888; z-index: 40; }
+
+    @media (max-width: 700px) {
+      .chrome-brand span { display: none; }
+      .btn span { display: none; }
+      .grid-2, .grid-3 { grid-template-columns: 1fr; }
+      .stage { padding: 8px; }
+      .lh-head, .lh-title, .lh-sub, .lh-body, .lh-foot { padding-left: 16px; padding-right: 16px; }
+      .cover .inner { padding: 24px 20px 0; }
+      .cover .bottom { padding: 12px 20px; }
+    }
+
+    @media print {
+      .chrome, .dock, .hint { display: none !important; }
+      .stage { position: static; background: #fff; padding: 0; }
+      .slide-frame { box-shadow: none; width: 100%; aspect-ratio: auto; height: auto; }
+      .slide { position: relative; opacity: 1 !important; page-break-after: always; height: auto; min-height: 90vh; }
+    }
+  </style>
+</head>
+<body>
+  <header class="chrome">
+    <div class="chrome-brand">
+      <img src="logo.png" alt="Memorial" />
+      <div class="sep"></div>
+      <span>Ağustos–Eylül 2026 · Özbekistan Programı</span>
+    </div>
+    <div class="chrome-actions">
+      <button class="btn" type="button" onclick="toggleFs()" title="Tam ekran">⛶ <span>Tam ekran</span></button>
+      <a class="btn btn-primary" href="Memorial_Agustos_Eylul_Programi.pptx" download>
+        ↓ <span>PowerPoint indir</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="stage">
+    <div class="slide-frame" id="frame">
+      <div class="slides" id="slides">
+
+        <!-- 1 COVER -->
+        <section class="slide active cover" data-i="0">
+          <div class="lh-top"></div>
+          <div class="inner">
+            <img src="logo.png" alt="Memorial" style="height:28px;width:auto;align-self:flex-start" />
+            <div class="eyebrow">SAĞLIK GRUBU</div>
+            <div class="bar"></div>
+            <h1>Ağustos – Eylül 2026<br/>Çalışma Programı</h1>
+            <p class="lead">Hekim ziyaret takvimine dayalı operasyon planı ve üç stratejik yön için gelişim yol haritası</p>
+            <div class="strip">
+              <strong>Özbekistan</strong> · Taşkent &amp; Buhara ·
+              <strong>Transplantasyon</strong> · <strong>Onkoloji</strong> · <strong>Ortopedi</strong>
+            </div>
+          </div>
+          <div class="bottom">www.memorial.com.tr · Kurumsal / Program Ofisi · Gizlidir</div>
+        </section>
+
+        <!-- 2 TOC -->
+        <section class="slide" data-i="1">
+          <div class="lh-top"></div>
+          <div class="lh-head">
+            <img src="logo.png" alt="Memorial" />
+            <div class="lh-meta">MEMORIAL SAĞLIK GRUBU<br/>Kurumsal Program · 2026</div>
+          </div>
+          <div class="lh-title">İçindekiler</div>
+          <div class="lh-sub">Program yapısı ve sunum akışı</div>
+          <div class="lh-body">
+            <div class="grid-2">
+              <div style="display:flex;flex-direction:column;gap:10px">
+                <div class="toc-item"><div class="n">01</div><div><div class="t">Genel bakış</div><div class="d">Hedefler, şehirler ve üç yön</div></div></div>
+                <div class="toc-item"><div class="n">02</div><div><div class="t">Ağustos programı</div><div class="d">Hekim ziyaretleri ve aktiviteler</div></div></div>
+                <div class="toc-item"><div class="n">03</div><div><div class="t">Eylül programı</div><div class="d">Ortopedi, transplantasyon, onkoloji</div></div></div>
+                <div class="toc-item"><div class="n">04</div><div><div class="t">Zaman çizelgesi</div><div class="d">Birleşik Ağustos–Eylül takvimi</div></div></div>
+              </div>
+              <div style="display:flex;flex-direction:column;gap:10px">
+                <div class="toc-item"><div class="n">05</div><div><div class="t">Transplantasyon planı</div><div class="d">Kapasite, protokol, eğitim</div></div></div>
+                <div class="toc-item"><div class="n">06</div><div><div class="t">Onkoloji planı</div><div class="d">Merkez, MDT, tanıtım</div></div></div>
+                <div class="toc-item"><div class="n">07</div><div><div class="t">Ortopedi planı</div><div class="d">Cerrahi, protez, rehabilitasyon</div></div></div>
+                <div class="toc-item"><div class="n">08</div><div><div class="t">Yol haritası</div><div class="d">Kısa / orta / uzun vade adımları</div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="lh-foot"><span>www.memorial.com.tr · Gizlidir — İç kullanım</span><span class="pg">2 / 11</span></div>
+        </section>
+
+        <!-- 3 AMAÇ -->
+        <section class="slide" data-i="2">
+          <div class="lh-top"></div>
+          <div class="lh-head">
+            <img src="logo.png" alt="Memorial" />
+            <div class="lh-meta">MEMORIAL SAĞLIK GRUBU<br/>Kurumsal Program · 2026</div>
+          </div>
+          <div class="lh-title">Programın amacı</div>
+          <div class="lh-sub">Ağustos–Eylül 2026 · Taşkent &amp; Buhara</div>
+          <div class="lh-body">
+            <div class="grid-3" style="height:auto;margin-bottom:12px">
+              <div class="card top-red">
+                <h3>Klinik ziyaretler</h3>
+                <p>Memorial uzman hekimlerin planlı gelişine göre hasta konsültasyonu, ameliyat ve vaka tartışması.</p>
+              </div>
+              <div class="card top-red">
+                <h3>Bilgi transferi</h3>
+                <p>Yerel ekiplere protokol, ameliyathane standardı ve multidisipliner kurul (MDT) uygulaması.</p>
+              </div>
+              <div class="card top-red">
+                <h3>Üç yön gelişimi</h3>
+                <p>Transplantasyon, onkoloji ve ortopedide kapasite artışı, yol haritası ve sürdürülebilir model.</p>
+              </div>
+            </div>
+            <div class="metric-bar">
+              <div class="lab">ODAK METRİKLERİ</div>
+              <div class="vals">
+                <strong>8</strong> <span>hekim ziyareti</span> &nbsp;&nbsp;
+                <strong>2</strong> <span>şehir</span> &nbsp;&nbsp;
+                <strong>3</strong> <span>stratejik yön</span> &nbsp;&nbsp;
+                <strong>MDT + eğitim</strong>
+              </div>
+            </div>
+          </div>
+          <div class="lh-foot"><span>www.memorial.com.tr · Gizlidir — İç kullanım</span><span class="pg">3 / 11</span></div>
+        </section>
+
+        <!-- 4 AĞUSTOS -->
+        <section class="slide" data-i="3">
+          <div class="lh-top"></div>
+          <div class="lh-head">
+            <img src="logo.png" alt="Memorial" />
+            <div class="lh-meta">MEMORIAL SAĞLIK GRUBU<br/>Kurumsal Program · 2026</div>
+          </div>
+          <div class="lh-title">Ağustos 2026 — Hekim programı</div>
+          <div class="lh-sub">Taşkent ve Buhara ziyaret takvimi</div>
+          <div class="lh-body">
+            <table class="m">
+              <thead>
+                <tr>
+                  <th>Tarih</th><th>Şehir</th><th>Hekim</th><th>Alan</th><th>Program odağı</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>17–24 Ağu</td><td>Taşkent</td><td>Prof. Dr. Gökhan Demirayak</td>
+                  <td>Jinekoloji / Cerrahi</td><td>Kompleks cerrahi, jinekolojik onkoloji</td>
+                </tr>
+                <tr>
+                  <td>17–24 Ağu</td><td>Taşkent</td><td>Op. Dr. Ali Osman Koyuncuoğlu</td>
+                  <td>Jinekoloji / IVF</td><td>Üreme sağlığı, cerrahi destek, ekip eğitimi</td>
+                </tr>
+                <tr>
+                  <td>20–21 Ağu</td><td>Taşkent</td><td>Doç. Dr. Atakan Demir</td>
+                  <td>Tıbbi Onkoloji</td><td>GI–HPB onkoloji konsültasyonu, tedavi planı</td>
+                </tr>
+                <tr>
+                  <td>21–22 Ağu</td><td>Taşkent</td><td>Prof. Dr. Betül Tavil</td>
+                  <td>Ped. Hemato-Onkoloji</td><td>Çocuk onkoloji / hematoloji, protokol</td>
+                </tr>
+                <tr>
+                  <td>25–26 Ağu</td><td>Buhara</td><td>Prof. Dr. A. İ. Emre Tekgündüz</td>
+                  <td>Hematoloji / Kök hücre</td><td>Hematoloji MDT, transplant aday değerlendirme</td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="note">Not: 17–24 Ağustos penceresinde jinekoloji ekibi uzun süreli; onkoloji/hematoloji ziyaretleri örtüşür — ortak MDT önerilir.</div>
+          </div>
+          <div class="lh-foot"><span>www.memorial.com.tr · Gizlidir — İç kullanım</span><span class="pg">4 / 11</span></div>
+        </section>
+
+        <!-- 5 EYLÜL -->
+        <section class="slide" data-i="4">
+          <div class="lh-top"></div>
+          <div class="lh-head">
+            <img src="logo.png" alt="Memorial" />
+            <div class="lh-meta">MEMORIAL SAĞLIK GRUBU<br/>Kurumsal Program · 2026</div>
+          </div>
+          <div class="lh-title">Eylül 2026 — Hekim programı</div>
+          <div class="lh-sub">Transplantasyon, ortopedi ve onkoloji</div>
+          <div class="lh-body">
+            <div class="grid-3">
+              <div class="card">
+                <div class="head-card"><div class="d">16–17 Eylül</div><div class="f">Taşkent · Ortopedi ve Travmatoloji</div></div>
+                <h3>Prof. Dr. Mustafa Kürklü</h3>
+                <ul>
+                  <li>Eklem / protez ve el cerrahisi konsültasyonları</li>
+                  <li>Robotik ve modern protez yaklaşımları</li>
+                  <li>Ameliyathane standartları ve hasta seçimi</li>
+                  <li>Yerel ekiple vaka bazlı eğitim</li>
+                </ul>
+              </div>
+              <div class="card">
+                <div class="head-card"><div class="d">18–19 Eylül</div><div class="f">Taşkent · Organ Transplantasyonu</div></div>
+                <h3>Prof. Dr. Kamil Yalçın Polat</h3>
+                <ul>
+                  <li>Karaciğer / böbrek aday değerlendirme</li>
+                  <li>Canlı verici süreç ve etik/protokol</li>
+                  <li>Transplant ünitesi altyapı yol haritası</li>
+                  <li>Cerrahi ekip ve YBÜ koordinasyonu</li>
+                </ul>
+              </div>
+              <div class="card">
+                <div class="head-card"><div class="d">Eylül (tarih teyit)</div><div class="f">Taşkent · Tıbbi Onkoloji</div></div>
+                <h3>Prof. Dr. Mustafa Özdoğan</h3>
+                <ul>
+                  <li>Kapsamlı onkoloji konsültasyon günleri</li>
+                  <li>Tedavi protokolleri ve klinik karar</li>
+                  <li>Onkoloji merkezi gelişim önerileri</li>
+                  <li>Hasta yolculuğu ve takip modeli</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="lh-foot"><span>www.memorial.com.tr · Gizlidir — İç kullanım</span><span class="pg">5 / 11</span></div>
+        </section>
+
+        <!-- 6 TIMELINE -->
+        <section class="slide" data-i="5">
+          <div class="lh-top"></div>
+          <div class="lh-head">
+            <img src="logo.png" alt="Memorial" />
+            <div class="lh-meta">MEMORIAL SAĞLIK GRUBU<br/>Kurumsal Program · 2026</div>
+          </div>
+          <div class="lh-title">Birleşik zaman çizelgesi</div>
+          <div class="lh-sub">Ağustos–Eylül · Öncelikli aktiviteler</div>
+          <div class="lh-body">
+            <div class="timeline"></div>
+            <div class="tl-points">
+              <div class="pt"><div class="dot"></div><div class="lb">17 Ağu</div><div class="sb">Jinekoloji
+ekibi başlar</div></div>
+              <div class="pt"><div class="dot"></div><div class="lb">20–22 Ağu</div><div class="sb">Onkoloji +
+ped. hematoloji</div></div>
+              <div class="pt"><div class="dot"></div><div class="lb">25–26 Ağu</div><div class="sb">Buhara
+hematoloji</div></div>
+              <div class="pt"><div class="dot"></div><div class="lb">16–17 Eyl</div><div class="sb">Ortopedi
+Kürklü</div></div>
+              <div class="pt"><div class="dot"></div><div class="lb">18–19 Eyl</div><div class="sb">Transplant
+Polat</div></div>
+            </div>
+            <div class="grid-3" style="margin-top:18px;height:auto">
+              <div class="soft"><h4>Ziyaret öncesi (7–10 gün)</h4><p>Hasta listesi, tetkikler, ameliyathane slotları, tercüme, lojistik</p></div>
+              <div class="soft"><h4>Ziyaret sırasında</h4><p>Konsültasyon, ameliyat, MDT, eğitim oturumu, raporlama</p></div>
+              <div class="soft"><h4>Ziyaret sonrası (14 gün)</h4><p>Takip planı, protokol taslağı, KPI, sonraki ziyaret brief’i</p></div>
+            </div>
+          </div>
+          <div class="lh-foot"><span>www.memorial.com.tr · Gizlidir — İç kullanım</span><span class="pg">6 / 11</span></div>
+        </section>
+
+        <!-- 7 ÜÇ YÖN -->
+        <section class="slide" data-i="6">
+          <div class="lh-top"></div>
+          <div class="lh-head">
+            <img src="logo.png" alt="Memorial" />
+            <div class="lh-meta">MEMORIAL SAĞLIK GRUBU<br/>Kurumsal Program · 2026</div>
+          </div>
+          <div class="lh-title">Üç yön — gelişim çerçevesi</div>
+          <div class="lh-sub">Özbekistan’da sürdürülebilir klinik kapasite</div>
+          <div class="lh-body">
+            <div class="grid-3">
+              <div class="card">
+                <div class="head-card" style="background:var(--navy)"><div class="d">Transplantasyon</div></div>
+                <p style="font-size:12px;font-weight:700;margin-bottom:4px">Prof. Dr. Kamil Yalçın Polat</p>
+                <p style="font-size:11px;color:var(--muted);margin-bottom:10px">Destek: Tekgündüz (kök hücre)</p>
+                <ul>
+                  <li>Organ nakli aday havuzu ve triaj</li>
+                  <li>Canlı verici süreci &amp; etik kurul</li>
+                  <li>Cerrahi + YBÜ + enfeksiyon kontrol</li>
+                  <li>Ulusal / uluslararası ağ bağlantısı</li>
+                </ul>
+              </div>
+              <div class="card">
+                <div class="head-card" style="background:var(--navy)"><div class="d">Onkoloji</div></div>
+                <p style="font-size:12px;font-weight:700;margin-bottom:4px">Demir · Tavil · Özdoğan</p>
+                <p style="font-size:11px;color:var(--muted);margin-bottom:10px">Hematoloji: Tekgündüz</p>
+                <ul>
+                  <li>MDT (tümör konseyi) standardı</li>
+                  <li>Tedavi protokolleri &amp; ilaç erişimi</li>
+                  <li>Pediatrik + erişkin hatları</li>
+                  <li>Erken tanı ve sevk ağı</li>
+                </ul>
+              </div>
+              <div class="card">
+                <div class="head-card" style="background:var(--navy)"><div class="d">Ortopedi</div></div>
+                <p style="font-size:12px;font-weight:700;margin-bottom:4px">Prof. Dr. Mustafa Kürklü</p>
+                <p style="font-size:11px;color:var(--muted);margin-bottom:10px">Protez / travma / el cerrahisi</p>
+                <ul>
+                  <li>Endoprotez programı olgunlaştırma</li>
+                  <li>Ameliyathane ve sterilite standardı</li>
+                  <li>Rehabilitasyon entegrasyonu</li>
+                  <li>Eğitim ve vaka kayıt sistemi</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="lh-foot"><span>www.memorial.com.tr · Gizlidir — İç kullanım</span><span class="pg">7 / 11</span></div>
+        </section>
+
+        <!-- 8 TRANSPLANT -->
+        <section class="slide" data-i="7">
+          <div class="lh-top"></div>
+          <div class="lh-head">
+            <img src="logo.png" alt="Memorial" />
+            <div class="lh-meta">MEMORIAL SAĞLIK GRUBU<br/>Kurumsal Program · 2026</div>
+          </div>
+          <div class="lh-title">Gelişim planı — Transplantasyon</div>
+          <div class="lh-sub">Organ nakli kapasitesi · Taşkent odağı</div>
+          <div class="lh-body">
+            <div class="phase">
+              <span class="tm">Ağustos–Eylül 2026</span>
+              <div class="ph">FAZ 1 · Kısa vade</div>
+              <div class="tx">Polat ziyareti: aday hasta paneli (18–19 Eyl) · YBÜ gap analizi · Kök hücre / hematoloji ortak vaka (Tekgündüz) · Alıcı–verici protokol taslağı</div>
+            </div>
+            <div class="phase">
+              <span class="tm">Ekim 2026 – Mart 2027</span>
+              <div class="ph">FAZ 2 · Orta vade</div>
+              <div class="tx">Transplant koordinatör ekibi · Enfeksiyon kontrol ve immünosupresyon eğitimi · Canlı verici etik kurul · Pilot böbrek / karaciğer aday programı</div>
+            </div>
+            <div class="phase">
+              <span class="tm">2027+</span>
+              <div class="ph">FAZ 3 · Uzun vade</div>
+              <div class="tx">Tam donanımlı transplant merkezi · Uluslararası mentorluk ağı · Kayıt sistemi ve sonuç KPI’ları · Bölgesel sevk merkezi rolü</div>
+            </div>
+          </div>
+          <div class="lh-foot"><span>www.memorial.com.tr · Gizlidir — İç kullanım</span><span class="pg">8 / 11</span></div>
+        </section>
+
+        <!-- 9 ONKOLOJİ -->
+        <section class="slide" data-i="8">
+          <div class="lh-top"></div>
+          <div class="lh-head">
+            <img src="logo.png" alt="Memorial" />
+            <div class="lh-meta">MEMORIAL SAĞLIK GRUBU<br/>Kurumsal Program · 2026</div>
+          </div>
+          <div class="lh-title">Gelişim planı — Onkoloji</div>
+          <div class="lh-sub">Erişkin · pediatrik · hematoloji entegrasyonu</div>
+          <div class="lh-body">
+            <div class="grid-2">
+              <div class="card left-red">
+                <h3>Program yapı taşları</h3>
+                <p style="margin:10px 0 4px;font-weight:700;font-size:12px">MDT standardı</p>
+                <p style="font-size:11px;margin-bottom:8px">Haftalık tümör konseyi; cerrahi, medikal onkoloji, hematoloji, radyoloji, patoloji</p>
+                <p style="margin:0 0 4px;font-weight:700;font-size:12px">Ziyaret penceresi</p>
+                <p style="font-size:11px;margin-bottom:8px">20–22 Ağu (Demir + Tavil), 25–26 Ağu Buhara (Tekgündüz), Eylül Özdoğan</p>
+                <p style="margin:0 0 4px;font-weight:700;font-size:12px">Hasta hazırlığı</p>
+                <p style="font-size:11px;margin-bottom:8px">Ön seçim, görüntüleme, patoloji özeti, dil desteği</p>
+                <p style="margin:0 0 4px;font-weight:700;font-size:12px">Protokol paketi</p>
+                <p style="font-size:11px">GI–HPB, pediatrik, solid tümör ve hematolojik maligniteler</p>
+              </div>
+              <div class="navy-panel">
+                <h3>90 GÜNLÜK HEDEFLER</h3>
+                <div class="kpi"><div class="dot">1</div><span>MDT formatı ve sekreterya netleşir</span></div>
+                <div class="kpi"><div class="dot">2</div><span>Taşkent–Buhara vaka hattı kurulur</span></div>
+                <div class="kpi"><div class="dot">3</div><span>Yerel ekip için eğitim paketi</span></div>
+                <div class="kpi"><div class="dot">4</div><span>İlaç / destek tedavi erişim haritası</span></div>
+                <div class="kpi"><div class="dot">5</div><span>Pediatrik sevk ve takip protokolü</span></div>
+                <div class="kpi"><div class="dot">6</div><span>Sonraki ziyaret için vaka bankası</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="lh-foot"><span>www.memorial.com.tr · Gizlidir — İç kullanım</span><span class="pg">9 / 11</span></div>
+        </section>
+
+        <!-- 10 ORTOPEDİ -->
+        <section class="slide" data-i="9">
+          <div class="lh-top"></div>
+          <div class="lh-head">
+            <img src="logo.png" alt="Memorial" />
+            <div class="lh-meta">MEMORIAL SAĞLIK GRUBU<br/>Kurumsal Program · 2026</div>
+          </div>
+          <div class="lh-title">Gelişim planı — Ortopedi</div>
+          <div class="lh-sub">Protez · travma · rehabilitasyon</div>
+          <div class="lh-body">
+            <div class="grid-3" style="height:auto;margin-bottom:12px">
+              <div class="card top-red">
+                <h3>16–17 Eylül yoğun program</h3>
+                <ul>
+                  <li>Önceden seçilmiş protez / kompleks vakalar</li>
+                  <li>Ameliyat + canlı demo</li>
+                  <li>Endikasyon workshop’u</li>
+                  <li>İmplant ve enfeksiyon yönetimi</li>
+                </ul>
+              </div>
+              <div class="card top-red">
+                <h3>Merkez kapasitesi</h3>
+                <ul>
+                  <li>Ameliyathane akışı audit</li>
+                  <li>İmplant stok / tedarik modeli</li>
+                  <li>Pre-op planlama</li>
+                  <li>Komplikasyon protokolü</li>
+                </ul>
+              </div>
+              <div class="card top-red">
+                <h3>Sürdürülebilir model</h3>
+                <ul>
+                  <li>Yıllık 2–3 ziyaret penceresi</li>
+                  <li>Mentorluk eşleşmesi</li>
+                  <li>Rehabilitasyon hattı</li>
+                  <li>Sonuç kaydı (KPI)</li>
+                </ul>
+              </div>
+            </div>
+            <div class="note">Bağlantı: Ortopedi (Kürklü, 16–17 Eyl) → Transplant (Polat, 18–19 Eyl) aynı haftada; ameliyathane ve lojistik ortak koordine edilmeli.</div>
+          </div>
+          <div class="lh-foot"><span>www.memorial.com.tr · Gizlidir — İç kullanım</span><span class="pg">10 / 11</span></div>
+        </section>
+
+        <!-- 11 CHECKLIST -->
+        <section class="slide" data-i="10">
+          <div class="lh-top"></div>
+          <div class="lh-head">
+            <img src="logo.png" alt="Memorial" />
+            <div class="lh-meta">MEMORIAL SAĞLIK GRUBU<br/>Kurumsal Program · 2026</div>
+          </div>
+          <div class="lh-title">Entegre yol haritası ve sonraki adımlar</div>
+          <div class="lh-sub">Operasyon checklist</div>
+          <div class="lh-body">
+            <table class="m">
+              <thead>
+                <tr><th>Adım</th><th>Sorumlu</th><th>Termin</th><th>Çıktı</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Hasta listesi &amp; triaj (3 yön)</td><td>Klinik koordinasyon</td><td>Ziyaretten 10 gün önce</td><td>Onaylı vaka dosyası</td></tr>
+                <tr><td>Ameliyathane / poliklinik slotları</td><td>Hastane yönetimi</td><td>Ziyaretten 7 gün önce</td><td>Günlük program</td></tr>
+                <tr><td>Tercüme &amp; hasta bilgilendirme</td><td>Hasta ilişkileri</td><td>Sürekli</td><td>Onam + özet not</td></tr>
+                <tr><td>MDT oturumları (Ağu–Eyl)</td><td>Tıbbi direktör</td><td>Ziyaret günleri</td><td>Karar tutanağı</td></tr>
+                <tr><td>Özdoğan tarihi teyidi</td><td>Program ofisi</td><td>Acil</td><td>Kesin Eylül tarihi</td></tr>
+                <tr><td>Ziyaret sonrası rapor + KPI</td><td>Birim liderleri</td><td>+14 gün</td><td>Gelişim panosu</td></tr>
+              </tbody>
+            </table>
+            <div class="note">Kritik: Prof. Dr. Mustafa Özdoğan için Eylül tarihi tabloda boş — program ofisi en kısa sürede teyit etmelidir.</div>
+          </div>
+          <div class="lh-foot"><span>www.memorial.com.tr · Gizlidir — İç kullanım</span><span class="pg">11 / 11</span></div>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <div class="hint">← → ok tuşları · boşluk · kaydırma</div>
+
+  <nav class="dock">
+    <button type="button" id="prev" aria-label="Önceki">‹</button>
+    <div class="progress"><i id="bar"></i></div>
+    <div class="counter" id="counter">1 / 11</div>
+    <button type="button" id="next" aria-label="Sonraki">›</button>
+  </nav>
+
+  <script>
+    const slides = [...document.querySelectorAll('.slide')];
+    const total = slides.length;
+    let i = 0;
+
+    function go(n) {
+      i = Math.max(0, Math.min(total - 1, n));
+      slides.forEach((s, idx) => s.classList.toggle('active', idx === i));
+      document.getElementById('counter').textContent = (i + 1) + ' / ' + total;
+      document.getElementById('bar').style.width = ((i + 1) / total * 100) + '%';
+      document.getElementById('prev').disabled = i === 0;
+      document.getElementById('next').disabled = i === total - 1;
+      location.hash = 'slide-' + (i + 1);
+    }
+
+    document.getElementById('prev').onclick = () => go(i - 1);
+    document.getElementById('next').onclick = () => go(i + 1);
+
+    document.addEventListener('keydown', (e) => {
+      if (['ArrowRight', 'ArrowDown', 'PageDown', ' '].includes(e.key)) {
+        e.preventDefault(); go(i + 1);
+      } else if (['ArrowLeft', 'ArrowUp', 'PageUp'].includes(e.key)) {
+        e.preventDefault(); go(i - 1);
+      } else if (e.key === 'Home') go(0);
+      else if (e.key === 'End') go(total - 1);
+      else if (e.key === 'f' || e.key === 'F') toggleFs();
+    });
+
+    // touch swipe
+    let tx = 0;
+    document.getElementById('frame').addEventListener('touchstart', (e) => {
+      tx = e.changedTouches[0].screenX;
+    }, { passive: true });
+    document.getElementById('frame').addEventListener('touchend', (e) => {
+      const dx = e.changedTouches[0].screenX - tx;
+      if (Math.abs(dx) > 50) go(i + (dx < 0 ? 1 : -1));
+    }, { passive: true });
+
+    function toggleFs() {
+      if (!document.fullscreenElement) document.documentElement.requestFullscreen?.();
+      else document.exitFullscreen?.();
+    }
+
+    // hash deep link
+    const m = location.hash.match(/slide-(\d+)/);
+    if (m) go(parseInt(m[1], 10) - 1);
+    else go(0);
+  </script>
+</body>
+</html>
